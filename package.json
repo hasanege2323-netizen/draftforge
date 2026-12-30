@@ -1,0 +1,25 @@
+{
+  "name": "draftforge-cad",
+  "version": "1.0.0",
+  "description": "2D CAD desktop application",
+  "main": "main.js",
+  "scripts": {
+    "test": "node test.js",
+    "icon": "node make-icon.js",
+    "pack": "node make-icon.js && electron-builder --dir",
+    "build": "node make-icon.js && electron-builder"
+  },
+  "build": {
+    "appId": "com.draftforge.cad",
+    "productName": "DraftForge CAD",
+    "files": ["main.js", "preload.js", "src/**/*"],
+    "win": { "target": ["nsis", "portable"], "icon": "build/icon.ico" },
+    "linux": { "target": "AppImage", "icon": "build/icon.png", "category": "Graphics" },
+    "mac": { "target": "dmg", "icon": "build/icon.png", "category": "public.app-category.graphics-design" },
+    "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true }
+  },
+  "devDependencies": {
+    "electron": "^35.0.0",
+    "electron-builder": "^25.1.8"
+  }
+}
