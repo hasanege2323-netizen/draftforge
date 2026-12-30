@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'">
+  <title>DraftForge CAD</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="title"><b>DF</b><span id="quick"></span><span id="fname"></span><input id="search" placeholder="Type a command"></div>
+  <div id="tabs"></div>
+  <div id="ribbon"></div>
+  <div id="docs"></div>
+  <div id="main">
+    <div id="stage"><canvas id="cv"></canvas>
+      <div id="dyn"><label>X <input id="dx"></label><label>Y <input id="dy"></label></div>
+    </div>
+    <div id="side"><div id="props"></div><div id="layers"></div></div>
+  </div>
+  <div id="cmd"><div id="hist"></div><div id="sugg"></div><div class="row"><span id="prompt">Command:</span><input id="line" autocomplete="off" spellcheck="false"></div></div>
+  <div id="status"></div>
+  <div id="menu"></div>
+  <script src="geometry.js"></script>
+  <script src="io.js"></script>
+  <script src="commands.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
