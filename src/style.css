@@ -1,0 +1,43 @@
+* { box-sizing: border-box; margin: 0; padding: 0 }
+body { height: 100vh; display: flex; flex-direction: column; overflow: hidden; background: #2e3440; color: #d8dee9; font: 12px "Segoe UI", sans-serif; user-select: none }
+button, input, select { font: inherit; color: inherit; background: #252b35; border: 1px solid #485162 }
+button { background: transparent; border-color: transparent; cursor: pointer }
+button:hover { background: #46566e; border-color: #5b9bd5 }
+button.on { background: #1f5f99; border-color: #5b9bd5 }
+#title { height: 32px; background: #1b2129; display: flex; align-items: center; gap: 10px; padding: 0 150px 0 8px; -webkit-app-region: drag }
+#title b { color: #4aa3e8; font-size: 16px }
+#title button, #title input { -webkit-app-region: no-drag; padding: 1px 6px }
+#fname { flex: 1; text-align: center }
+#tabs { background: #252b35; display: flex }
+#tabs button { padding: 3px 14px }
+#tabs button.on { background: #3b4453; border-color: transparent }
+#ribbon { display: flex; background: #3b4453; height: 108px; overflow-x: auto; flex-shrink: 0 }
+.panel { display: flex; flex-direction: column; border-right: 1px solid #2a303b; padding: 2px 4px }
+.tools { flex: 1; display: grid; grid-template-rows: repeat(3, 26px); grid-auto-flow: column; gap: 1px }
+.tools button { display: flex; align-items: center; gap: 4px; padding: 0 5px; white-space: nowrap }
+.panel.closed .tools { display: none }
+.ptitle { text-align: center; color: #9aa5b8; cursor: pointer; margin-top: auto }
+svg { width: 18px; height: 18px; fill: none; stroke: #e5e9f0; stroke-width: 1.5 }
+#docs { display: flex; background: #252b35; border-top: 1px solid #1b2129 }
+#docs button { padding: 2px 14px }
+#main { flex: 1; display: flex; min-height: 0 }
+#stage { flex: 1; position: relative; min-width: 0; background: #212830 }
+canvas { position: absolute; width: 100%; height: 100%; cursor: none }
+#dyn { position: absolute; display: none; pointer-events: none; background: #1b2129cc; padding: 2px }
+#dyn input { width: 86px; margin-right: 4px }
+#side { width: 320px; overflow: auto; border-left: 2px solid #1b2129 }
+#side h4 { background: #252b35; padding: 4px 6px }
+#side table { width: 100%; border-collapse: collapse }
+#side td { padding: 1px 3px }
+#side input:not([type]), #side select { width: 100% }
+.layer { border-bottom: 1px solid #485162; padding: 4px; display: flex; flex-wrap: wrap; gap: 3px }
+#cmd { position: relative; background: #1b2129; border-top: 2px solid #485162 }
+#hist { height: 54px; overflow: auto; padding: 2px 8px; color: #9aa5b8; user-select: text; white-space: pre-wrap }
+.row { display: flex; gap: 8px; padding: 3px 8px; background: #3b4453 }
+#line { flex: 1; background: transparent; border: 0; outline: 0 }
+#sugg { position: absolute; bottom: 26px; left: 70px; background: #252b35; display: flex; flex-direction: column; align-items: stretch }
+#status { display: flex; align-items: center; gap: 2px; background: #252b35; padding: 1px 6px }
+#status span { margin-right: 12px }
+#menu { position: fixed; display: none; flex-direction: column; background: #252b35; border: 1px solid #5b9bd5; min-width: 150px; z-index: 9 }
+#menu button { text-align: left; padding: 3px 12px }
+```[cite: 1]
